@@ -1,0 +1,252 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HFM Withdrawal Email</title>
+<style>
+    body{
+        margin:0;
+        padding:0;
+        background:#f2f2f2;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    table{
+        border-spacing:0;
+    }
+
+    .wrapper{
+        width:100%;
+        table-layout:fixed;
+        background:#f2f2f2;
+        padding:20px 0;
+    }
+
+    .main{
+        background:#ffffff;
+        margin:0 auto;
+        width:100%;
+        max-width:700px;
+        border-collapse:collapse;
+    }
+
+    .header img{
+        width:100%;
+        display:block;
+    }
+
+    .content{
+        padding:40px 45px;
+        color:#111111;
+        font-size:18px;
+        line-height:1.6;
+    }
+
+    .content p{
+        margin:0 0 28px;
+    }
+
+    .details{
+        margin-top:20px;
+        margin-bottom:30px;
+    }
+
+    .details strong{
+        font-weight:700;
+    }
+
+    .footer{
+        background:#000000;
+        color:#ffffff;
+        padding:40px 30px;
+    }
+
+    .button-row{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        margin-bottom:40px;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .btn-outline{
+        border:1px solid #666;
+        color:#ffffff;
+        padding:18px 40px;
+        text-decoration:none;
+        border-radius:12px;
+        font-size:18px;
+        display:inline-block;
+    }
+
+    .btn-red{
+        background:#ff0000;
+        color:#ffffff;
+        padding:18px 35px;
+        text-decoration:none;
+        border-radius:12px;
+        font-size:18px;
+        display:inline-block;
+        font-weight:bold;
+    }
+
+    .divider{
+        border-top:1px solid #444;
+        margin:35px 0;
+    }
+
+    .footer-grid{
+        display:flex;
+        justify-content:space-between;
+        flex-wrap:wrap;
+        gap:30px;
+    }
+
+    .footer h3{
+        font-size:18px;
+        margin-bottom:20px;
+        font-weight:normal;
+    }
+
+    .store-btn{
+        display:block;
+        width:180px;
+        margin-bottom:15px;
+    }
+
+    .socials{
+        display:flex;
+        gap:15px;
+        flex-wrap:wrap;
+        font-size:28px;
+        align-items:center;
+    }
+
+    .socials span{
+        color:#ffffff;
+    }
+
+    @media screen and (max-width:600px){
+        .content{
+            padding:30px 25px;
+            font-size:16px;
+        }
+
+        .button-row{
+            flex-direction:column;
+            align-items:flex-start;
+        }
+
+        .footer-grid{
+            flex-direction:column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <table class="main" align="center">
+
+        <!-- HEADER -->
+        <tr>
+            <td class="header">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/HFM_logo.svg/1200px-HFM_logo.svg.png" alt="HFM Logo">
+            </td>
+        </tr>
+
+        <!-- CONTENT -->
+        <tr>
+            <td class="content">
+
+                <p>Dear Kamogelo Matsetela,</p>
+
+                <p>
+                    We would like to inform you that your withdrawal request has been successfully received and is currently being processed.
+                </p>
+
+                <div class="details">
+                    <p><strong>Withdrawal Details:</strong></p>
+
+                    <p>
+                        <strong>Trading Account:</strong> 5050267869<br>
+                        <strong>Account Name:</strong> Investment Account<br>
+                        <strong>Requested Withdrawal Amount:</strong> USD 10,108.00<br>
+                        <strong>Request Date:</strong> 23 May 2026<br>
+                        <strong>Status:</strong> Pending Processing
+                    </p>
+                </div>
+
+                <p>
+                    Please note that processing times may vary depending on the selected withdrawal method and verification requirements. Funds will be transferred to your registered payment method once approved.
+                </p>
+
+                <p>
+                    If you did not authorize this request or require assistance, please contact our support team immediately.
+                </p>
+
+                <p>
+                    Thank you for trading with HFM.
+                </p>
+
+                <p>
+                    Kind regards,<br>
+                    HFM Client Operations Team
+                </p>
+
+            </td>
+        </tr>
+
+        <!-- FOOTER -->
+        <tr>
+            <td class="footer">
+
+                <div class="button-row">
+                    <a href="#" class="btn-outline">Contact us</a>
+
+                    <a href="#" class="btn-red">Log in to Client Area</a>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="footer-grid">
+
+                    <div>
+                        <h3>Download our HFM App</h3>
+
+                        <img class="store-btn" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+
+                        <img class="store-btn" src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+                    </div>
+
+                    <div>
+                        <h3>Follow us on</h3>
+
+                        <div class="socials">
+                            <span>f</span>
+                            <span>X</span>
+                            <span>◎</span>
+                            <span>✈</span>
+                            <span>in</span>
+                            <span>▶</span>
+                            <span>♫</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="divider"></div>
+
+            </td>
+        </tr>
+
+    </table>
+</div>
+
+</body>
+</html>
+```
